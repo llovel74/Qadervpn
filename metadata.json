@@ -1,0 +1,6 @@
+{
+  "name": "QaderVPN",
+  "description": "Professional Android VPN manager and Call of Duty Mobile network booster with real protocol parsing, subscription auto-sync, latency diagnostics, and FPS monitoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

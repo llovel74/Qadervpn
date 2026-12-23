@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">QaderVPN</string>
+    <string name="vpn_notification_channel_name">QaderVPN Tunnel</string>
+    <string name="vpn_notification_channel_desc">Shows active VPN tunnel status and live throughput.</string>
+    <string name="vpn_notification_title_connected">QaderVPN Connected</string>
+    <string name="vpn_notification_title_connecting">QaderVPN Connecting…</string>
+    <string name="vpn_notification_action_disconnect">Disconnect</string>
+</resources>
